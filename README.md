@@ -1,4 +1,4 @@
-# Git Practical 3
+# Git Practical 3 - Version B
 
 A simple greeting application demonstrating Git and GitHub workflows.
 
