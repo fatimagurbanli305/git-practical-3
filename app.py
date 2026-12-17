@@ -1,7 +1,10 @@
 def greet(name):
-    if not name:
+    """Return a greeting, treating missing or whitespace-only names as guests."""
+    if not name or not name.strip():
         return "Hello, Guest!"
-    return f"Hello, {name}!"
+    return f"Hello, {name.strip()}!"
+
 
 if __name__ == "__main__":
-    print(greet("Fatima"))
+    name = input("Enter your name: ")
+    print(greet(name))
